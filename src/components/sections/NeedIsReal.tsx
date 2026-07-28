@@ -178,7 +178,7 @@ export function NeedIsReal() {
                     marginBottom: '0.9rem',
                   }}
                 >
-                  Women
+                  New Parents
                 </div>
                 <p
                   style={{
@@ -189,7 +189,7 @@ export function NeedIsReal() {
                     marginBottom: '1.2rem',
                   }}
                 >
-                  experience lasting health problems after childbirth — yet 75% of those with postpartum depression never receive treatment.
+                  new parents lack reliable social support networks during the postpartum period — leaving mothers vulnerable to isolation, depression, and burnout.
                 </p>
                 <div
                   style={{
@@ -211,7 +211,7 @@ export function NeedIsReal() {
                       display: 'block',
                     }}
                   />
-                  WHO · MMHLA · CDC
+                  Pew Research Center
                 </div>
               </div>
             </motion.div>

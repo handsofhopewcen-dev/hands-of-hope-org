@@ -38,8 +38,8 @@ const programs = [
   },
   {
     icon: '📣',
-    title: 'Community Outreach & Advocacy Initiatives',
-    desc: 'Promote maternal and child wellness through events, outreach programs, partnerships, and advocacy for underserved families.',
+    title: 'Community Outreach & Resource Navigation',
+    desc: 'Proactive outreach into underserved communities through health education events, resource fairs, family assistance, donation drives, and collaborative partnerships with local organizations, churches, civic groups, and healthcare providers.',
     color: 'var(--gold)',
   },
 ]
